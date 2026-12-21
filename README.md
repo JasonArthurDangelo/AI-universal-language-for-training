@@ -35,4 +35,32 @@ Because code also uses prose, that doesn't get lost either. Because the context 
 
 The Method:
 
-### This is a placeholder for now. ###
+The way I am envisioning this concept, is as follows. (Rough outline)
+
+1: English would first be reduced, in a short context comparison, to remove unneeded compounding of many words and short phrases. Things like "to-go", vs "to go", and "can't" vs "can not", and "cannonball" vs "cannon ball", while preserving words like "carpool", as opposed to separation as "car pool", which is a different context.
+
+- For medical, scientific, legal and code linguistics. This multiple constructor from individual or "unique" contextualized words, will have larger gains from reductions.
+
+- In a sense, this is already similar to what AI is doing with tokens. This is simply confined to whole words, with contextually splittable distinctions retained.
+
+2: This next part is another form of reduction by phonetics. In the prior example of "to", "too", "two" and "2". It extends to cover things like "knight" vs "night", and "Wednesday" and "knife". With the phonetics as the keys that AI will use, with the contextual sub-id, in the raw creation of the AI's "own language base".
+
+- The contextual relations to the phonetic word IDs, is like a mini dictionary reference. The sub-IDs acting like a context dictionary enumeration or a page target hash link. Again I will state that contexts will have more than one related ID for them. like, "go", "continue, "proceed". similar to a thesaurus within that dictionary of contexts.
+
+3: With the unique AI contextual "words" now as its own "language library". The English linguistics need to be trained to translate the AI language into English prose. This, in a sense, closes the loop for the English to AI to English conversion.
+
+- With this conversion in mind, all English data can now be converted to AI language. Which is where all training of data should ONLY be done now.
+
+- Once the AI learns the data, it can use its own language to create a reply, in AI language. Unhindered by shared weights, or the burden of English and Spanish translation tainting actual relational thinking weights. ETC.
+
+- When the answer is ready, the AI simply uses the trained library expert needed for that desired language output. The result is the English version of that answer, or Spanish version of that answer, etc.
+
+5: Adding new languages would follow the same process. The majority of contextualized words already exist. However, new languages can safely expand the AI language, as new contextual word representations are discovered. For instance there may not be a word for something in Spanish, which has an English version. Again, this is where an update to the English training output would need to be managed, only in the English training portion. The AI would have to learn, in that library, what English text would convey that same context, not that exact Spanish word.
+
+- The use of phonetics also reduces individual language text symbols from tainting the AI's language model. The shape of a word it letter, or the glyph of a letter, or the ISO-binary index of a letter, is the other major reduction. A feature only kept in the language library training, outside of AI's language library.
+
+6: In addition to the above, there is another element that I call the "variable context names". These are words like "Bobby" and "quickly" and "my_math_function" and "x". Some are in the AI library as context words already. These are tracked or tagged as "personal" and "variable's, with their own, disposable, temporary sub-contexts. Used often in prose, code, math, science, theory, data-sets, etc.
+
+- The self-declared importance and context of these values are considered as being "insertable" within responses, as well as being extractable from prompts. This requires a smaller evaluation training, which is dedicated only to this purpose. Again, so it is not tainting other word data or tokens. The bonus of hot-swapping and renaming values, also not harming what is already composed or submitted as a prompt.
+
+### END OF: "The Method", for the moment ###
