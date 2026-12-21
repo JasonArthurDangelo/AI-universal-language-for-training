@@ -31,7 +31,7 @@ So, that extends to code too. We already have a form of universal foundation for
 
 The example I will use is the following. "For" in code, has a different context than "for" and "four" and "4", in non-code prose. So, it remains safe from being tainted, and still translates to English, Spanish, Java, VB6, Power Basic, and others. Again, because the AI has it as a contextual standard "word", by ID. It can be trained as code, without being specific to any code language or harming literature prose.
 
-Because code also uses prose, that doesn't get lost either. Because the context of pride is learned within the context of code. That also makes "variable parts of code" trainable, without actually training all the "named variable parts", as if they were implicitly bound to the surrounding code context words.
+Because code also uses prose, that doesn't get lost either. Because the context of prose is learned within the context of code. That also makes "variable parts of code" trainable, without actually training all the "named variable parts", as if they were implicitly bound to the surrounding code context words.
 
 The Method:
 
